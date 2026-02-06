@@ -1,0 +1,31 @@
+body {
+    background: #f8f9fa;
+}
+
+h2 {
+    color: #343a40;
+}
+
+#contactsTable td, #contactsTable th {
+    vertical-align: middle;
+}
+
+.btn-edit {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.btn-edit:hover {
+    background-color: #e0a800;
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.btn-delete:hover {
+    background-color: #b52a37;
+    color: #fff;
+}
